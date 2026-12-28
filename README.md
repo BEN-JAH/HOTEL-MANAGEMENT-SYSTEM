@@ -1,28 +1,48 @@
-# hotel-management-system
-*Hotel management system is an Tkinter based(Python module) application that can be used by any hotel to :-*
- 
--Reserve a room
+# Hotel booking and billing
 
--To get the status of room (i.e. available or reserved)
+A Python program that runs in the terminal and handles a guest's stay, from check-in to the final bill. I started it while learning Python in 2022.
 
--To check the amenities available in the room
+## What it does
 
--To check the total number of guests in the hotel now
+- Records the guest's name, address and dates, and gives them a room number
+- Offers four room classes and works out the rent for the stay
+- Takes food and drink orders
+- Prints a bill with room rent, food, the service charge and the total
+- Asks again when a date or number isn't valid
 
--To find the total number of available and reserved rooms
+Bookings are kept only while the program is running.
 
--To manage staff
+## Example bill
 
--To find contacts of different authorities of hotel
+```
+**** TOTAL BILL ****
+Name:            Test Guest
+Address:         Nairobi
+Check-in:        2026-10-01
+Check-out:       2026-10-04 (nights: 3)
+Room number:     1
+Room class:      Class B
+Room rent:       9,000
+Food:            220
+Subtotal:        9,220
+Service charge:  1,000
+Grand total:     10,220
+```
 
--To find the payment information by providing the payment id
+## Running it
 
-A filter is also provided which gives you the option to fill fields(amenities) according to the guest's choice and find the available rooms with the choosen amenities sorted in order from lowest price to highest price
+You need Python 3.8 or later, with nothing else to install.
 
-The project is incomplete, i'm so sorry 
+```
+python main.py
+```
 
+To run the tests:
 
+```
+python -m unittest
+```
 
+## Author
 
-## Requirements
-
+Benjamin Musyoki: [GitHub](https://github.com/BEN-JAH) · [Portfolio](https://benjaminmusyoki-github-io.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/benjamin-musyoki-a597a2222/)
