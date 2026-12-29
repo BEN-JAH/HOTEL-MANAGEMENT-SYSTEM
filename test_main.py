@@ -9,7 +9,7 @@ from main import Booking
 
 
 def booking():
-    return Booking(1, "Test Guest", "Nairobi", date(2026, 10, 1), date(2026, 10, 4))
+    return Booking(1, "Test Guest", "12 Example Street", date(2026, 10, 1), date(2026, 10, 4))
 
 
 class BookingTest(unittest.TestCase):
@@ -25,7 +25,7 @@ class BookingTest(unittest.TestCase):
 
     def test_check_out_must_be_after_check_in(self):
         with self.assertRaises(ValueError):
-            Booking(1, "Test Guest", "Nairobi", date(2026, 10, 4), date(2026, 10, 4))
+            Booking(1, "Test Guest", "12 Example Street", date(2026, 10, 4), date(2026, 10, 4))
 
     def test_rejects_choices_that_are_not_listed(self):
         stay = booking()
@@ -46,14 +46,14 @@ class MenuTest(unittest.TestCase):
 
     def test_full_visit(self):
         output = self.run_program(
-            "1", "Test Guest", "Nairobi", "2026-10-01", "2026-10-03",
+            "1", "Test Guest", "12 Example Street", "2026-10-01", "2026-10-03",
             "2", "1", "3", "5", "2", "4", "5")
         self.assertIn("Grand total:     9,300", output)
 
     def test_recovers_from_mistakes(self):
         output = self.run_program(
             "4", "abc", "7",
-            "1", "Test Guest", "Nairobi", "tomorrow", "2026-10-03", "2026-10-01",
+            "1", "Test Guest", "12 Example Street", "tomorrow", "2026-10-03", "2026-10-01",
             "2026-10-01", "2026-10-03", "2", "9", "5")
         self.assertIn("enter the guest's details first", output)
         self.assertIn("must be after the check-in date", output)
