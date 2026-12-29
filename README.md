@@ -17,7 +17,7 @@ Bookings are kept only while the program is running.
 ```
 **** TOTAL BILL ****
 Name:            Test Guest
-Address:         Nairobi
+Address:         12 Example Street
 Check-in:        2026-10-01
 Check-out:       2026-10-04 (nights: 3)
 Room number:     1
